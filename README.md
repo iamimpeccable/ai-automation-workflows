@@ -27,3 +27,5 @@ It is an N8N based automation workflow project folder.
 - Workflow automation
 - Data normalization
 - Scheduled pipelines
+
+<img width="800" height="379" alt="image" src="https://github.com/user-attachments/assets/5db442a8-1cde-4ec4-9b4e-aa7f3792a499" />
